@@ -1,0 +1,4 @@
+{
+  "name": "RISC-V GNU Toolchain",
+  "image": "ghcr.io/mrexodia/riscv-toolchain-docker/riscv-gnu-toolchain:latest"
+}
