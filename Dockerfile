@@ -73,6 +73,7 @@ RUN set -eux; \
       --enable-strip; \
     make -j"${JOBS:-$(nproc)}"; \
     make -j"${JOBS:-$(nproc)}" linux; \
+    make -j"${JOBS:-$(nproc)}" build-sim SIM=qemu; \
     rm -rf /tmp/riscv-gnu-toolchain
 
 # ── Stage 2: Runtime ─────────────────────────────────────────────────────────
